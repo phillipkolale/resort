@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect with Us | L'Ambroisie Sanctuary</title>
+    <link rel="stylesheet" href="resort-style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="about.html" class="logo">L'AMBROISIE <span>SANCTUARY.</span></a>
+            <nav>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="facilities.html">Facilities</a></li>
+                    <li><a href="gallery.html">Signature Menu</a></li>
+                    <li><a href="contact.html" class="active">Connect</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="parallax-header-hero" style="background-image: url('https://images.unsplash.com/photo-1584132967334-10e028bd69f7?q=80&w=1920&auto=format&fit=crop');">
+        <div class="hero-inner-txt">
+            <h1>Initiate Connection</h1>
+            <p>Reach out to our round-the-clock administrative concierge desk to coordinate scheduling logistics.</p>
+        </div>
+    </section>
+
+    <main class="main-wrapper">
+        <div class="glass-container-card layout-split-two">
+            
+            <div>
+                <h2 class="section-headline" style="text-align: left;">Direct Communications <span>Registry</span></h2>
+                <div class="section-tagline" style="text-align: left; margin-bottom: 35px;">Private Logistics Operational Lines</div>
+                
+                <div class="info-channel-block">
+                    <div class="icon-circle-badge">LOC</div>
+                    <div>
+                        <h4 style="font-size:12px; color:var(--clay-muted); text-transform:uppercase;">Sanctuary Location Coordinates</h4>
+                        <p style="font-size:15px; font-weight:600;">Elgeyo Border Foothills, Eldoret, Kenya</p>
+                    </div>
+                </div>
+
+                <div class="info-channel-block">
+                    <div class="icon-circle-badge">TEL</div>
+                    <div>
+                        <h4 style="font-size:12px; color:var(--clay-muted); text-transform:uppercase;">Private Concierge Office Switchboard</h4>
+                        <p style="font-size:15px; font-weight:600;">+254 (0) 700 000 000</p>
+                    </div>
+                </div>
+
+                <div class="info-channel-block">
+                    <div class="icon-circle-badge">EML</div>
+                    <div>
+                        <h4 style="font-size:12px; color:var(--clay-muted); text-transform:uppercase;">Secure Digital Inquiry Network</h4>
+                        <p style="font-size:15px; font-weight:600; color:var(--brass-gold);">sanctuary@lambroisie.internal</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="background: rgba(0,0,0,0.25); border: 1px solid var(--border-glass); padding: 35px; border-radius: 12px;">
+                <form id="resortGlobalInquiryForm">
+                    <div class="input-control-row">
+                        <label>Your Full Identity</label>
+                        <input type="text" id="contactUser" class="resort-input-element" placeholder="e.g., Honorable Member" required>
+                    </div>
+                    <div class="input-control-row">
+                        <label>Secure Communication Email</label>
+                        <input type="email" id="contactEmail" class="resort-input-element" placeholder="e.g., user@domain.com" required>
+                    </div>
+                    <div class="input-control-row">
+                        <label>Target Sanctuary Department</label>
+                        <select id="contactDept" class="resort-input-element" style="color: var(--clay-muted);" required>
+                            <option value="General Concierge">General Corporate Concierge Desk</option>
+                            <option value="Helipad Logistics">Flight Deck & Helipad Operations</option>
+                            <option value="Culinary Preorders">Bespoke Kitchen Preorder Routing</option>
+                        </select>
+                    </div>
+                    <div class="input-control-row">
+                        <label>Logistical Directives or Preferences</label>
+                        <textarea id="contactMsg" class="resort-input-element" rows="4" placeholder="Detail scheduling constraints, security preferences, or menu needs..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-premium-gold">Transmit Operational Request</button>
+                </form>
+            </div>
+            
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 L'Ambroisie Systems. All Rights Reserved. Luxury Sanctuary Engineering.</p>
+    </footer>
+
+    <script src="resort-engine.js"></script>
+</body>
+</html>

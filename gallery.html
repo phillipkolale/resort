@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signature Culinary Cards | L'Ambroisie Sanctuary</title>
+    <link rel="stylesheet" href="resort-style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">L'AMBROISIE <span>SANCTUARY.</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">The Sanctuary</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="facilities.html">Facilities</a></li>
+                    <li><a href="gallery.html" class="active">Signature Menu</a></li>
+                    <li><a href="contact.html">Connect</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="parallax-header-hero" style="background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1920&auto=format&fit=crop');">
+        <div class="hero-inner-txt">
+            <h1>The Culinary Best Six</h1>
+            <p>Savor our highly acclaimed, hand-crafted food selections and premium reserve cocktail blends.</p>
+        </div>
+    </section>
+
+    <main class="main-wrapper">
+        <div class="glass-container-card">
+            <h2 class="section-headline">Signature <span>Gastronomy Gallery</span></h2>
+            <div class="section-tagline">Curated Seasonal Selections</div>
+            
+            <div class="filter-button-dock">
+                <button class="filter-btn active" onclick="filterGallery('all')">Everything</button>
+                <button class="filter-btn" onclick="filterGallery('dish')">Signature Dishes</button>
+                <button class="filter-btn" onclick="filterGallery('drink')">Reserve Drinks</button>
+            </div>
+
+            <div class="grid-three-columns" id="culinaryGalleryGrid">
+                <!-- Card 1: Dish -->
+                <div class="culinary-showcase-card" data-category="dish">
+                    <span class="tag-classification">Entrée</span>
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=600&auto=format&fit=crop" alt="Iberico Pork Ribs" class="culinary-img-wrap">
+                    <div class="culinary-meta-box">
+                        <div class="culinary-title-row">
+                            <h3>Smoked Iberico Pork Ribs</h3>
+                            <span class="culinary-price">KES 4,500</span>
+                        </div>
+                        <p style="font-size:13px; color:var(--clay-muted); margin-bottom:15px;">Glazed with deep bourbon reduction sauces and served alongside flame-charred wild asparagus spears.</p>
+                        <button class="btn-premium-gold" onclick="preorderItem('Smoked Iberico Pork Ribs')">Preorder Delicacy</button>
+                    </div>
+                </div>
+
+                <!-- Card 2: Dish -->
+                <div class="culinary-showcase-card" data-category="dish">
+                    <span class="tag-classification">Signature Plat</span>
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=600&auto=format&fit=crop" alt="Truffle Mushroom Pizza" class="culinary-img-wrap">
+                    <div class="culinary-meta-box">
+                        <div class="culinary-title-row">
+                            <h3>Winter Black Truffle Pizza</h3>
+                            <span class="culinary-price">KES 3,200</span>
+                        </div>
+                        <p style="font-size:13px; color:var(--clay-muted); margin-bottom:15px;">Earthy wild chanterelle mushrooms, local cream mozzarella, and shaved black winter truffle shavings.</p>
+                        <button class="btn-premium-gold" onclick="preorderItem('Winter Black Truffle Pizza')">Preorder Delicacy</button>
+                    </div>
+                </div>
+
+                <!-- Card 3: Dish -->
+                <div class="culinary-showcase-card" data-category="dish">
+                    <span class="tag-classification">Ocean Catch</span>
+                    <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=80&w=600&auto=format&fit=crop" alt="Pan-Seared Salmon" class="culinary-img-wrap">
+                    <div class="culinary-meta-box">
+                        <div class="culinary-title-row">
+                            <h3>Crisp Atlantic Salmon</h3>
+                            <span class="culinary-price">KES 3,800</span>
+                        </div>
+                        <p style="font-size:13px; color:var(--clay-muted); margin-bottom:15px;">Pan-seared Atlantic salmon accompanied by chive emulsion and garlic-whipped potato silk.</p>
+                        <button class="btn-premium-gold" onclick="preorderItem('Crisp Atlantic Salmon')">Preorder Delicacy</button>
+                    </div>
+                </div>
+
+                <!-- Card 4: Drink -->
+                <div class="culinary-showcase-card" data-category="drink">
+                    <span class="tag-classification">Crafted Cocktail</span>
+                    <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=600&auto=format&fit=crop" alt="Old Fashioned" class="culinary-img-wrap">
+                    <div class="culinary-meta-box">
+                        <div class="culinary-title-row">
+                            <h3>Old Fashioned Reserve</h3>
+                            <span class="culinary-price">KES 1,600</span>
+                        </div>
+                        <p style="font-size:13px; color:var(--clay-muted); margin-bottom:15px;">Small-batch aged bourbon, aromatic house bitters, and single-source Madagascar vanilla oils.</p>
+                        <button class="btn-premium-gold" onclick="preorderItem('Old Fashioned Reserve')">Preorder Selection</button>
+                    </div>
+                </div>
+
+                <!-- Card 5: Drink -->
+                <div class="culinary-showcase-card" data-category="drink">
+                    <span class="tag-classification">Signature Mix</span>
+                    <img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?q=80&w=600&auto=format&fit=crop" alt="Botanical Tonic" class="culinary-img-wrap">
+                    <div class="culinary-meta-box">
+                        <div class="culinary-title-row">
+                            <h3>Smoked Botanical Tonic</h3>
+                            <span class="culinary-price">KES 1,400</span>
+                        </div>
+                        <p style="font-size:13px; color:var(--clay-muted); margin-bottom:15px;">Artisan distilled floral gin, smoked rosemary branches, and cold-pressed yuzu fruit juices.</p>
+                        <button class="btn-premium-gold" onclick="preorderItem('Smoked Botanical Tonic')">Preorder Selection</button>
+                    </div>
+                </div>
+
+                <!-- Card 6: Drink -->
+                <div class="culinary-showcase-card" data-category="drink">
+                    <span class="tag-classification">Elixir</span>
+                    <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=600&auto=format&fit=crop" alt="Hibiscus Crimson Chill" class="culinary-img-wrap">
+                    <div class="culinary-meta-box">
+                        <div class="culinary-title-row">
+                            <h3>Hibiscus Crimson Chill</h3>
+                            <span class="culinary-price">KES 1,200</span>
+                        </div>
+                        <p style="font-size:13px; color:var(--clay-muted); margin-bottom:15px;">A non-alcoholic herbal extract infused with wild berries, sweet mint, and sparkling ginger water.</p>
+                        <button class="btn-premium-gold" onclick="preorderItem('Hibiscus Crimson Chill')">Preorder Selection</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 L'Ambroisie Systems. All Rights Reserved. Luxury Sanctuary Engineering.</p>
+    </footer>
+
+    <script src="resort-engine.js"></script>
+</body>
+</html>
